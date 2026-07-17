@@ -1,0 +1,26 @@
+/* uni.scss - 全局 SCSS 变量 */
+
+/* 主题色 */
+$primary: #1A73E8;
+$primary-light: #E8F0FE;
+$success: #34A853;
+$warning: #FBBC04;
+$danger: #EA4335;
+
+/* 文字颜色 */
+$text-primary: #333333;
+$text-secondary: #666666;
+$text-muted: #999999;
+
+/* 背景色 */
+$bg-page: #F5F5F5;
+$bg-card: #FFFFFF;
+
+/* 边框 */
+$border-color: #E5E5E5;
+
+/* 圆角 */
+$radius-sm: 8rpx;
+$radius-md: 16rpx;
+$radius-lg: 24rpx;
+$radius-xl: 32rpx;

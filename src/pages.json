@@ -1,0 +1,94 @@
+{
+  "easycom": {
+    "autoscan": true,
+    "custom": {}
+  },
+  "pages": [
+    {
+      "path": "pages/home/index",
+      "style": {
+        "navigationBarTitleText": "智汇南洋",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/login/index",
+      "style": {
+        "navigationBarTitleText": "登录"
+      }
+    },
+    {
+      "path": "pages/scenario/index",
+      "style": {
+        "navigationBarTitleText": "情景实战"
+      }
+    },
+    {
+      "path": "pages/scenario/chat/index",
+      "style": {
+        "navigationBarTitleText": "AI 对话",
+        "enablePullDownRefresh": false
+      }
+    },
+    {
+      "path": "pages/learning-map/index",
+      "style": {
+        "navigationBarTitleText": "学习地图"
+      }
+    },
+    {
+      "path": "pages/daily-challenge/index",
+      "style": {
+        "navigationBarTitleText": "每日挑战"
+      }
+    },
+    {
+      "path": "pages/profile/index",
+      "style": {
+        "navigationBarTitleText": "我的",
+        "navigationStyle": "custom"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "智汇南洋",
+    "navigationBarBackgroundColor": "#FFFFFF",
+    "backgroundColor": "#F5F5F5",
+    "app-plus": {
+      "background": "#efeff4"
+    }
+  },
+  "tabBar": {
+    "color": "#999999",
+    "selectedColor": "#1A73E8",
+    "borderStyle": "black",
+    "backgroundColor": "#ffffff",
+    "list": [
+      {
+        "pagePath": "pages/home/index",
+        "iconPath": "static/icons/home.png",
+        "selectedIconPath": "static/icons/home-active.png",
+        "text": "首页"
+      },
+      {
+        "pagePath": "pages/scenario/index",
+        "iconPath": "static/icons/chat.png",
+        "selectedIconPath": "static/icons/chat-active.png",
+        "text": "情景实战"
+      },
+      {
+        "pagePath": "pages/learning-map/index",
+        "iconPath": "static/icons/map.png",
+        "selectedIconPath": "static/icons/map-active.png",
+        "text": "学习地图"
+      },
+      {
+        "pagePath": "pages/profile/index",
+        "iconPath": "static/icons/user.png",
+        "selectedIconPath": "static/icons/user-active.png",
+        "text": "我的"
+      }
+    ]
+  }
+}
